@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "SSM3K339R_LF")(type "KiCad")(uri "${KIPRJMOD}/Library/SSM3K339R_LF/SSM3K339R_LF.kicad_sym")(options "")(descr ""))
+)
