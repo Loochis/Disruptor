@@ -1,0 +1,2 @@
+../Drivers/MPU6050_Driver/Src/ArduinoWrapper.c:6:7:mapArduino	1
+../Drivers/MPU6050_Driver/Src/ArduinoWrapper.c:10:1:__io_putchar	1

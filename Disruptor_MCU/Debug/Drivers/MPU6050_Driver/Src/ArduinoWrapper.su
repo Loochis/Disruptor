@@ -1,0 +1,2 @@
+../Drivers/MPU6050_Driver/Src/ArduinoWrapper.c:6:7:mapArduino	32	static
+../Drivers/MPU6050_Driver/Src/ArduinoWrapper.c:10:1:__io_putchar	16	static

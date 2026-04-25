@@ -1,0 +1,16 @@
+../Drivers/MPU6050_Driver/Src/I2Cdev.c:58:8:I2Cdev_readBit	24	static
+../Drivers/MPU6050_Driver/Src/I2Cdev.c:75:8:I2Cdev_readBitW	24	static
+../Drivers/MPU6050_Driver/Src/I2Cdev.c:93:8:I2Cdev_readBits	32	static
+../Drivers/MPU6050_Driver/Src/I2Cdev.c:123:8:I2Cdev_readBitsW	32	static
+../Drivers/MPU6050_Driver/Src/I2Cdev.c:151:8:I2Cdev_readByte	16	static
+../Drivers/MPU6050_Driver/Src/I2Cdev.c:163:8:I2Cdev_readWord	16	static
+../Drivers/MPU6050_Driver/Src/I2Cdev.c:176:8:I2Cdev_readBytes	40	static
+../Drivers/MPU6050_Driver/Src/I2Cdev.c:212:8:I2Cdev_readWords	48	static
+../Drivers/MPU6050_Driver/Src/I2Cdev.c:256:9:I2Cdev_writeBit	32	static
+../Drivers/MPU6050_Driver/Src/I2Cdev.c:272:9:I2Cdev_writeBitW	32	static
+../Drivers/MPU6050_Driver/Src/I2Cdev.c:294:9:I2Cdev_writeBits	32	static
+../Drivers/MPU6050_Driver/Src/I2Cdev.c:327:9:I2Cdev_writeBitsW	32	static
+../Drivers/MPU6050_Driver/Src/I2Cdev.c:358:9:I2Cdev_writeByte	16	static
+../Drivers/MPU6050_Driver/Src/I2Cdev.c:369:9:I2Cdev_writeWord	16	static
+../Drivers/MPU6050_Driver/Src/I2Cdev.c:381:9:I2Cdev_writeBytes	32	static
+../Drivers/MPU6050_Driver/Src/I2Cdev.c:412:9:I2Cdev_writeWords	48	static

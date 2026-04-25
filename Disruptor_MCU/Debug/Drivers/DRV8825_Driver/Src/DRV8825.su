@@ -1,0 +1,12 @@
+../Drivers/DRV8825_Driver/Src/DRV8825.c:10:6:DRV8825_Initialize	16	static
+../Drivers/DRV8825_Driver/Src/DRV8825.c:15:6:DRV8825_Stop	16	static
+../Drivers/DRV8825_Driver/Src/DRV8825.c:28:6:DRV8825_SetEnabled	16	static
+../Drivers/DRV8825_Driver/Src/DRV8825.c:32:6:DRV8825_SetMicrosteps	16	static
+../Drivers/DRV8825_Driver/Src/DRV8825.c:63:6:DRV8825_SetFrequency	16	static
+../Drivers/DRV8825_Driver/Src/DRV8825.c:78:6:DRV8825_SetAngle	16	static
+../Drivers/DRV8825_Driver/Src/DRV8825.c:83:6:DRV8825_IncrementAngle	16	static
+../Drivers/DRV8825_Driver/Src/DRV8825.c:87:6:DRV8825_SetSteps	16	static
+../Drivers/DRV8825_Driver/Src/DRV8825.c:101:6:DRV8825_IncrementSteps	16	static
+../Drivers/DRV8825_Driver/Src/DRV8825.c:105:6:DRV8825_CheckLimits	24	static
+../Drivers/DRV8825_Driver/Src/DRV8825.c:117:10:Helper_FrequencyToPeriod	16	static
+../Drivers/DRV8825_Driver/Src/DRV8825.c:121:6:DRV8825_UpdateTick	32	static
